@@ -1,5 +1,10 @@
-Cinema Hall Management System – Database Setup & Project Report
+# CinemaHallDB SQL Scripts
 
-This repository contains the SQL Server database script, setup guide, and report for the Cinema Hall Management System, a C# Windows Forms desktop application for cinema operations: movie scheduling, seat reservation, food ordering, payment, ticketing, and revenue reporting.
+Supporting SQL scripts for my university OOP2 assignment.
 
-Original project: borno-beep/Cinema-Hall-Management-System All application source code and the original SQL script belong to the original author. This repository was prepared for a course assignment (download, configure, run, and test the project).
+- Schema.sql & SetupDatabase.sql: from the original project https://github.com/borno-beep/Cinema-Hall-Management-System
+  (created by borno-beep)
+- Cinema Hall Management System.pdf: project report
+- OOP2 Assignment Video Demonstration.txt: video demonstration link
+
+Database: CinemaHallDB on SQL Server. Run SetupDatabase.sql for complete setup (creates the database, tables, and sample data).
